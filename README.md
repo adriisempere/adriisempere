@@ -25,7 +25,7 @@
 
 ---
 
-## 👤 Sobre mí
+## Sobre mí
 
 ```bash
 adrian@omarchy:~$ cat sobre_mi.txt
@@ -40,16 +40,15 @@ poco a poco, trabajos de ciberseguridad.
 adrian@omarchy:~$ _
 ```
 
-## ⚡ Ahora mismo
+## Ahora mismo
 
-- 🛡️ **Laboratorio de ciberseguridad:** Parrot OS sobre QEMU/KVM, Wazuh para monitorización y detección, y Volatility 2 y 3 para forense de memoria.
-- 🤖 **JARVIS:** un asistente personal de IA con voz y lenguaje natural que orquesta modelos, herramientas y automatizaciones sobre mi propio sistema.
-- 🦀 **Rust:** explorándolo como primer lenguaje de sistemas.
-- 🌃 **Un juego ambientado en Night City:** hackeo estilo *Breach Protocol*, roguelike de texto y un asistente de lore con RAG, todo en uno.
+- **Laboratorio de ciberseguridad:** Parrot OS sobre QEMU/KVM, Wazuh para monitorización y detección, y Volatility 2 y 3 para forense de memoria.
+- **JARVIS:** un asistente personal de IA con voz y lenguaje natural que orquesta modelos, herramientas y automatizaciones sobre mi propio sistema.
+- **Rust:** explorándolo como primer lenguaje de sistemas.
 
 ---
 
-## 🧰 Stack
+## Stack
 
 <div align="center">
 
@@ -91,46 +90,38 @@ Me interesan el análisis forense, la detección de amenazas, las auditorías de
 
 ---
 
-## 🚀 Proyectos
+## Proyectos
 
 | Proyecto | Qué es | Estado |
 |---|---|---|
 | **JARVIS** | Asistente personal de IA: voz y lenguaje natural, gestión de archivos y apps, automatizaciones y memoria. Modelos locales + externos para optimizar costes | 🔧 En construcción |
 | **Laboratorio de ciberseguridad** | Entorno propio para practicar defensa, forense y pentesting, con las prácticas documentadas como portfolio | 🔧 En construcción |
-| **Night City** | Juego que mezcla un clon de *Breach Protocol*, un roguelike de texto y un asistente de lore con IA | 📐 En diseño |
-| **Aprende a programar jugando** | App web estilo Duolingo con editor HTML/CSS/JS en vivo y retos progresivos | 📐 En diseño |
+| **Aprende a programar jugando** | App web estilo Duolingo con editor HTML/CSS/JS en vivo y retos progresivos | En diseño |
+| **Cuaderno** | Mi propia app que funciona como Notion para mis apuntes, calendario y seguimiento de rutinas y entretenimiento. | Completa |
+| **Atlas** | Una app de noticias gratuita que te proporciona varios puntos de vista de un conflicto o de la situación política de un país. | 🔧 En construcción |
 
 <!-- Cuando tengas los repos, enlaza cada proyecto: **[JARVIS](https://github.com/adriisempere/jarvis)** -->
 
 ---
 
-## 💼 Experiencia
+## Experiencia
 
 - **Prácticas · Serbatic:** desarrollo de aplicaciones con Ionic (Angular y TypeScript).
 - **Formación:** cursos y estudio autodidacta de desarrollo web y ciberseguridad.
 
 ---
 
-## 📊 Estadísticas
+## Estadísticas
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=adriisempere&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FCEE0A&icon_color=00F0FF&text_color=C9D1D9&locale=es" alt="Estadísticas de GitHub"/>
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adriisempere&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=FCEE0A&text_color=C9D1D9&locale=es" alt="Lenguajes más usados"/>
 
 <img src="https://streak-stats.demolab.com?user=adriisempere&theme=dark&hide_border=true&background=0D1117&ring=FCEE0A&fire=FF003C&currStreakNum=FCEE0A&sideNums=C9D1D9&currStreakLabel=00F0FF&sideLabels=C9D1D9&dates=8B949E&locale=es" alt="Racha de contribuciones"/>
 
 </div>
 
----
-
-## 🎮 Fuera del teclado
-
-Estrategia profunda y mapas enormes (Crusader Kings), historia medieval, Cyberpunk 2077, hardware y setups de estética oscura y minimalista. Y la guitarra eléctrica, que va llegando.
-
----
-
-## 📬 Contacto
+## Contacto
 
 <div align="center">
 
