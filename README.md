@@ -54,7 +54,7 @@ adrian@omarchy:~$ _
 
 **Desarrollo**
 
-<img src="https://skillicons.dev/icons?i=ts,angular,ionic,html,css,rust,git,github,vscode&theme=dark" alt="TypeScript, Angular, Ionic, HTML, CSS, Rust, Git, GitHub, VS Code"/>
+<img src="https://skillicons.dev/icons?i=ts,angular,html,css,rust,git,github,vscode&theme=dark" alt="TypeScript, Angular, Ionic, HTML, CSS, Rust, Git, GitHub, VS Code"/>
 
 **Sistemas e infraestructura**
 
