@@ -9,8 +9,8 @@
 
 <a href="https://github.com/adriisempere">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1200&color=FCEE0A&center=true&vCenter=true&width=720&height=50&lines=Desarrollador+web+autodidacta;Especializ%C3%A1ndome+en+ciberseguridad;Montando+mi+laboratorio+de+pentesting+y+forense;Construyendo+JARVIS%3A+mi+asistente+personal+con+IA">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1200&color=C2185B&center=true&vCenter=true&width=720&height=50&lines=Desarrollador+web+autodidacta;Especializ%C3%A1ndome+en+ciberseguridad;Montando+mi+laboratorio+de+pentesting+y+forense;Construyendo+JARVIS%3A+mi+asistente+personal+con+IA" alt="Desarrollador web autodidacta, especializándome en ciberseguridad" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1200&color=FCEE0A&center=true&vCenter=true&width=720&height=50&lines=Desarrollador+web+autodidacta;Especializ%C3%A1ndome+en+ciberseguridad;Montando+mi+laboratorio+de+pentesting+y+forense;Dise%C3%B1ando+Edec%C3%A1n%3A+mi+asistente+personal+con+IA">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1200&color=C2185B&center=true&vCenter=true&width=720&height=50&lines=Desarrollador+web+autodidacta;Especializ%C3%A1ndome+en+ciberseguridad;Montando+mi+laboratorio+de+pentesting+y+forense;Dise%C3%B1ando+Edec%C3%A1n%3A+mi+asistente+personal+con+IA" alt="Desarrollador web autodidacta, especializándome en ciberseguridad" />
   </picture>
 </a>
 
@@ -42,8 +42,8 @@ adrian@omarchy:~$ _
 
 ## Ahora mismo
 
-- **Laboratorio de ciberseguridad:** Parrot OS sobre QEMU/KVM, Wazuh para monitorización y detección, y Volatility 2 y 3 para forense de memoria.
-- **JARVIS:** un asistente personal de IA con voz y lenguaje natural que orquesta modelos, herramientas y automatizaciones sobre mi propio sistema.
+- **Laboratorio de ciberseguridad:** máquinas virtuales y contenedores, Wazuh para monitorización y detección, y Volatility 2 y 3 para forense de memoria.
+- **Edecán:** mi asistente personal de IA, en diseño: voz, automatizaciones y memoria entre sesiones.
 - **Rust:** explorándolo como primer lenguaje de sistemas.
 
 ---
@@ -62,7 +62,6 @@ adrian@omarchy:~$ _
 
 **Ciberseguridad**
 
-<img src="https://img.shields.io/badge/Parrot_OS-00F0FF?style=for-the-badge&logo=parrotsecurity&logoColor=0D1117" alt="Parrot OS"/>
 <img src="https://img.shields.io/badge/Wazuh-005571?style=for-the-badge&logo=wazuh&logoColor=white" alt="Wazuh"/>
 <img src="https://img.shields.io/badge/Volatility_2_%2F_3-FF003C?style=for-the-badge&logoColor=white" alt="Volatility 2 y 3"/>
 <img src="https://img.shields.io/badge/pfSense-212121?style=for-the-badge&logo=pfsense&logoColor=white" alt="pfSense"/>
@@ -80,7 +79,7 @@ Aprendo con prácticas reales y dejo los resultados documentados.
 | Área | Herramientas |
 |---|---|
 | Sistema base | Omarchy (Arch Linux) |
-| Virtualización | QEMU/KVM · virt-manager · Parrot OS |
+| Virtualización | QEMU/KVM · virt-manager |
 | Contenedores | Docker · Podman |
 | Monitorización y detección | Wazuh |
 | Forense digital | Volatility 2 y 3 (memoria) |
@@ -94,20 +93,21 @@ Me interesan el análisis forense, la detección de amenazas, las auditorías de
 
 | Proyecto | Qué es | Estado |
 |---|---|---|
-| **JARVIS** | Asistente personal de IA: voz y lenguaje natural, gestión de archivos y apps, automatizaciones y memoria. Modelos locales + externos para optimizar costes | 🔧 En construcción |
-| **Laboratorio de ciberseguridad** | Entorno propio para practicar defensa, forense y pentesting, con las prácticas documentadas como portfolio | 🔧 En construcción |
-| **Aprende a programar jugando** | App web estilo Duolingo con editor HTML/CSS/JS en vivo y retos progresivos | En diseño |
-| **Cuaderno** | Mi propia app que funciona como Notion para mis apuntes, calendario y seguimiento de rutinas y entretenimiento. | Completa |
-| **Atlas** | Una app de noticias gratuita que te proporciona varios puntos de vista de un conflicto o de la situación política de un país. | 🔧 En construcción |
-
-<!-- Cuando tengas los repos, enlaza cada proyecto: **[JARVIS](https://github.com/adriisempere/jarvis)** -->
+| **Cuaderno** | Mi propio Notion: notas, apuntes, calendario y tareas sincronizados entre ordenador y móvil | En uso |
+| **Portal de clientes de Ofiseg** | Web pública y zona privada con doble factor. Proyecto académico | 🔧 En local |
+| **Atlas** | Noticias por país, con varios puntos de vista de cada conflicto | 🔧 En construcción |
+| **[GreenPoints](https://github.com/adriisempere/Proyecto-2-DAW)** | Reciclaje con puntos y ranking, en PHP y MySQL | Terminado |
+| **[Nido](https://github.com/adriisempere/nido)** | Gestión de gastos e ingresos, con API en Node y PostgreSQL | 🔧 En construcción |
+| **[Bastión Neón](https://github.com/adriisempere/omarchy-bastion-neon-theme)** | Tema oscuro para Omarchy, con fondos generados por código | Publicado |
+| **Laboratorio de ciberseguridad** | Entorno propio para practicar defensa, forense y pentesting | 🔧 En construcción |
+| **Edecán** | Asistente personal de IA | En diseño |
 
 ---
 
 ## Experiencia
 
 - **Prácticas · Serbatic:** desarrollo de aplicaciones con Ionic (Angular y TypeScript).
-- **Formación:** cursos y estudio autodidacta de desarrollo web y ciberseguridad.
+- **Formación:** curso de especialización en Ciberseguridad (CIFP Nº1, Cuenca), en curso, y estudio autodidacta.
 
 ---
 
